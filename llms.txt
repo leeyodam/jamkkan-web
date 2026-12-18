@@ -1,0 +1,59 @@
+# 잠깐만 (Jamkkan)
+
+> 잠깐만(Jamkkan)은 인스타 릴스, 유튜브 쇼츠, 틱톡처럼 습관적으로 켜는 앱을 열기 전에 5초 멈춤 화면을 보여 주고, 정말 열지 사용자가 스스로 고르게 돕는 스마트폰 중독 방지·디지털 디톡스 앱입니다. Jamkkan is a mindful app blocker and screen time app for iOS and Android: it shows a 5-second pause before you open social media apps you chose, such as Instagram, TikTok, or YouTube Shorts, so you can stop doomscrolling and decide on purpose.
+
+## 잠깐만은 어떤 앱인가요? / What is Jamkkan?
+
+- 앱 실행 전 5초 대기 화면으로 습관적인 SNS 접속 사이에 짧은 틈을 만드는 앱입니다.
+- 강제 차단 앱과 달리 앱을 잠그지 않습니다. 5초 멈춤 뒤 이유를 고르고, 정한 시간만큼만 열거나 열지 않고 돌아갑니다. 마지막 선택은 항상 사용자에게 있습니다.
+- 이름 / Name: 한국어 "잠깐만", 그 외 언어 "Jamkkan"
+- 개발자 / Developer: YODAM
+- 패키지명·번들 ID / Package & bundle ID: com.yodam.jamkkan
+- 플랫폼 / Platforms: Android, iOS (Google Play와 App Store 출시 준비 중 / coming soon)
+- 공식 사이트 / Official site: https://jamkkan.yodams.com/
+
+## 작동 방식 / How it works
+
+1. 사용자가 줄이고 싶은 앱(예: 인스타그램, 유튜브, 틱톡)을 보호할 앱으로 등록합니다. Android는 사용 정보 접근과 다른 앱 위에 표시 권한을, iOS는 사용자가 만든 단축어 자동화를 사용합니다.
+2. 등록한 앱을 열면 5초 멈춤(숨 고르기) 화면이 먼저 나타납니다.
+3. 시간이 지나면 앱을 열려는 이유(예: 습관, 휴식, 지루함, 정보 확인, 기타)를 고릅니다.
+4. 정한 시간만큼만 열거나, 열지 않고 돌아갑니다.
+5. 돌아간 순간은 하루 영수증과 주간 통계로 정리되어, 스크린타임 대신 나에게 돌려준 시간을 보여 줍니다.
+
+## 강제 차단 앱과 무엇이 다른가요? / How is it different from strict app blockers?
+
+강제 차단 앱(hard app blockers)은 제한 시간이 지나면 앱을 열 수 없게 막습니다. 잠깐만은 마음챙김형 앱 차단(mindful app blocker) 방식으로, 앱을 막지 않고 열기 직전의 자동적인 행동에 5초의 멈춤을 두어 스스로 선택하게 합니다.
+
+## 개인정보 / Privacy
+
+- 앱의 모든 기록과 설정은 기기 안의 SQLite 데이터베이스에만 저장됩니다. 개발자 서버로 전송되지 않으며, 오프라인에서도 동작합니다.
+- 회원가입, 로그인, 이름, 이메일, 전화번호, 위치 정보를 요구하지 않습니다.
+- 앱은 광고 SDK나 분석 도구를 사용하지 않습니다.
+- 웹사이트(jamkkan.yodams.com)는 추후 개인정보를 배려한 집계형 방문 분석(Google Analytics 4)을 사용할 수 있으며, 현재는 설정되어 있지 않습니다.
+
+## 지원 언어 / Supported languages (8)
+
+ko (한국어), en (English), ja (日本語), de (Deutsch), fr (Français), es (Español), zh-Hant (繁體中文), pt-BR (Português, Brasil). 언어에 따라 기본 추천 앱 목록이 달라집니다.
+
+## 요금 / Pricing
+
+- 무료 / Free: 보호할 앱 2개, 5초 멈춤, 하루 영수증, 주간 통계
+- Pro 월간 / Pro Monthly: ₩4,900 (US$4.99)
+- Pro 연간 / Pro Yearly (추천, 월간 대비 58% 절약 / recommended, save 58%): ₩24,000 (US$24.99)
+- Pro 평생 / Pro Lifetime: ₩59,000 (US$59.99)
+- Pro 기능: 보호 앱 개수 제한 없음, 앱별 대기·허용 시간 설정, 월간·전체 통계
+- 가격은 스토어 표시 금액이 기준이며 국가와 세금에 따라 달라질 수 있습니다.
+
+## 자주 묻는 질문 / FAQ
+
+- 인스타 릴스나 유튜브 쇼츠를 습관적으로 켜는 걸 어떻게 줄이나요? 줄이고 싶은 앱을 잠깐만에 등록하면, 그 앱을 열 때 5초 멈춤이 먼저 나타나고 이후 정한 시간만큼만 열거나 돌아갑니다.
+- How do I stop opening Instagram Reels, TikTok, or YouTube Shorts automatically? Add those apps to Jamkkan. A 5-second pause appears before the app opens, then you choose to open it briefly or go back.
+- 개인정보나 사용 기록이 서버로 전송되나요? 아니요. 모든 기록은 기기 안 SQLite에만 저장됩니다. / Is my data sent to a server? No, everything stays on your device.
+
+## 링크 / Links
+
+- [홈 / Home](https://jamkkan.yodams.com/)
+- [개인정보처리방침 / Privacy Policy](https://jamkkan.yodams.com/privacy.html)
+- [이용약관 / Terms of Service](https://jamkkan.yodams.com/terms.html)
+- [고객지원 / Support](https://jamkkan.yodams.com/support.html)
+- 문의 / Contact: info@yodams.com
