@@ -38,10 +38,10 @@ ko (한국어), en (English), ja (日本語), de (Deutsch), fr (Français), es (
 ## 요금 / Pricing
 
 - 무료 / Free: 보호할 앱 2개, 5초 멈춤, 하루 영수증, 주간 통계
-- Pro 월간 / Pro Monthly: ₩4,900 (US$4.99)
-- Pro 연간 / Pro Yearly (추천, 월간 대비 58% 절약 / recommended, save 58%): ₩24,000 (US$24.99)
+- Pro 월간 / Pro Monthly: ₩3,900 (US$4.99)
+- Pro 연간 / Pro Yearly (추천, 한국 월간 대비 38% 절약 / recommended, save 50% vs monthly in USD): ₩29,000 (US$29.99)
 - Pro 평생 / Pro Lifetime: ₩59,000 (US$59.99)
-- Pro 기능: 보호 앱 개수 제한 없음, 앱별 대기·허용 시간 설정, 월간·전체 통계
+- Pro 기능 / Pro features: 보호 앱 개수 제한 없음, 앱별 대기·허용 시간 설정, 월간·전체 통계, 심야 모드, 광고 없는 이용 / unlimited protected apps, per-app pause and allowed time, monthly and all-time stats, Night mode, ad-free experience
 - 가격은 스토어 표시 금액이 기준이며 국가와 세금에 따라 달라질 수 있습니다.
 
 ## 자주 묻는 질문 / FAQ
