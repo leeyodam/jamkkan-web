@@ -2,6 +2,15 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2GG0FSG3K0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2GG0FSG3K0');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>지원 및 자주 묻는 질문 | 잠깐만(Jamkkan) 앱 차단·스크린타임 설정</title>
 <meta name="description" content="릴스·쇼츠·틱톡을 열기 전 5초 멈춤 앱 잠깐만(Jamkkan)의 설정 방법, Android 권한, iOS 단축어 자동화, Pro 구매 복원, 데이터 삭제 안내.">
@@ -26,7 +35,6 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap">
 <link rel="stylesheet" href="styles.css">
-<script src="analytics-config.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -80,9 +88,9 @@
           <li>설정의 배터리 또는 앱 정보 화면에서 "배터리 최적화" 항목을 찾아요.</li>
           <li>"잠깐만"을 "최적화 안 함" 또는 "제한 없음"으로 바꿔요.</li>
         </ol>
-        <h3>알림</h3>
-        <p>Android 13 이상에서는 보호 중임을 알려 주는 알림을 위해 알림 권한을 허용해 주세요.</p>
-        <p>필수 권한 두 가지(사용 정보 접근, 다른 앱 위에 표시)를 허용한 뒤 "보호 서비스"가 "잠깐만 보호 중"으로 바뀌면 설정이 끝난 거예요.</p>
+        <h3>상태바 알림 표시</h3>
+        <p>보호 중임을 알려 주는 상태바 알림을 위해 알림 권한을 허용해 주세요. Android 13 이상에서는 권한 요청 창에서 허용하고, 알림이 꺼져 있다면 앱 알림 설정에서 켜 주세요.</p>
+        <p>처음 시작할 때는 사용 정보 접근 허용, 다른 앱 위에 표시 허용, 배터리 최적화 제외 허용, 상태바 알림 표시 허용의 4가지 권한이 모두 켜져야 다음 단계로 넘어갈 수 있어요. 자동 멈춤은 따로 켜고 끌 필요 없이 항상 켜져 있고, 권한이 모두 허용되면 자동으로 시작돼요.</p>
       </section>
 
       <section id="ios">
@@ -115,7 +123,7 @@
       <section id="faq">
         <h2>자주 묻는 질문</h2>
         <h3>차단할 앱을 열어도 숨 고르기 화면이 뜨지 않아요.</h3>
-        <p>Android에서는 사용 정보 접근과 다른 앱 위에 표시 권한이 모두 허용되어 있는지, 보호 서비스가 켜져 있는지 확인해 주세요. 배터리 최적화 때문에 보호 서비스가 꺼졌다면 배터리 최적화에서 제외해 주세요. iPhone에서는 해당 앱의 단축어 자동화가 "즉시 실행"으로 저장되어 있는지 확인해 주세요.</p>
+        <p>Android에서는 사용 정보 접근, 다른 앱 위에 표시, 배터리 최적화 제외, 상태바 알림 표시의 4가지 필수 권한이 모두 허용되어 있는지 확인해 주세요. 자동 멈춤은 항상 켜져 있으며, 권한이 빠지면 홈 화면 위에 권한 안내가 표시돼요. iPhone에서는 해당 앱의 단축어 자동화가 "즉시 실행"으로 저장되어 있는지 확인해 주세요.</p>
         <h3>회원가입이 필요한가요?</h3>
         <p>아니요. 계정 없이 설치 후 바로 사용할 수 있어요.</p>
         <h3>무료로 앱을 몇 개까지 등록할 수 있나요?</h3>
@@ -127,7 +135,7 @@
       <section id="english" lang="en">
         <h2>English summary</h2>
         <h3>Android setup</h3>
-        <p>Open Settings in the app and go to the protection setup section. Allow "Usage access" for Jamkkan, allow "Display over other apps", and exclude Jamkkan from battery optimization. On Android 13 or later, also allow notifications. Protection is active when the protection service shows as running. Menu names can differ slightly by device maker.</p>
+        <p>Open Settings in the app and go to the protection setup section. Allow the 4 required permissions: usage access, display over other apps, battery optimization exemption, and status bar notifications. Auto-pause is always on and starts automatically once these permissions are allowed. Menu names can differ slightly by device maker.</p>
         <h3>iOS Shortcuts automation</h3>
         <p>In the Shortcuts app, open Automation and create a new automation. Choose "App", select the app to pause and "Is Opened", and choose "Run Immediately". Add the "Open URLs" action and enter a link such as <code>jamkkan://intervene?app=Instagram</code>. Create one automation for each app you want to pause.</p>
         <h3>Restore Pro</h3>

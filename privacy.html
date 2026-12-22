@@ -2,23 +2,32 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2GG0FSG3K0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2GG0FSG3K0');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>개인정보처리방침 | 잠깐만(Jamkkan) 스마트폰 중독 방지·스크린타임 앱</title>
-<meta name="description" content="디지털 디톡스 앱 잠깐만(Jamkkan) 개인정보처리방침. 앱의 멈춤 기록과 사용 기록은 기기 안 SQLite에만 저장되고 서버로 전송되지 않으며, 개발자는 개인정보를 수집하지 않습니다.">
+<meta name="description" content="디지털 디톡스 앱 잠깐만(Jamkkan) 개인정보처리방침. 앱의 멈춤 기록과 설정은 기기 안 SQLite에만 저장되고 개발자 서버로 전송되지 않습니다. 무료 버전의 Google AdMob 광고와 앱·웹사이트의 Google Analytics(Firebase) 이용 통계 처리 내용을 안내합니다.">
 <meta name="theme-color" content="#FAF8F5">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="개인정보처리방침 | 잠깐만(Jamkkan) 스마트폰 중독 방지·스크린타임 앱">
-<meta property="og:description" content="디지털 디톡스 앱 잠깐만(Jamkkan) 개인정보처리방침. 앱의 멈춤 기록과 사용 기록은 기기 안 SQLite에만 저장되고 서버로 전송되지 않으며, 개발자는 개인정보를 수집하지 않습니다.">
+<meta property="og:description" content="디지털 디톡스 앱 잠깐만(Jamkkan) 개인정보처리방침. 앱의 멈춤 기록과 설정은 기기 안 SQLite에만 저장되고 개발자 서버로 전송되지 않습니다. 무료 버전의 Google AdMob 광고와 앱·웹사이트의 Google Analytics(Firebase) 이용 통계 처리 내용을 안내합니다.">
 <link rel="canonical" href="https://jamkkan.yodams.com/privacy.html">
 <meta property="og:url" content="https://jamkkan.yodams.com/privacy.html">
 <meta property="og:image" content="https://jamkkan.yodams.com/assets/og-image.png">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="개인정보처리방침 | 잠깐만(Jamkkan) 스마트폰 중독 방지·스크린타임 앱">
-<meta name="twitter:description" content="디지털 디톡스 앱 잠깐만(Jamkkan) 개인정보처리방침. 앱의 멈춤 기록과 사용 기록은 기기 안 SQLite에만 저장되고 서버로 전송되지 않으며, 개발자는 개인정보를 수집하지 않습니다.">
+<meta name="twitter:description" content="디지털 디톡스 앱 잠깐만(Jamkkan) 개인정보처리방침. 앱의 멈춤 기록과 설정은 기기 안 SQLite에만 저장되고 개발자 서버로 전송되지 않습니다. 무료 버전의 Google AdMob 광고와 앱·웹사이트의 Google Analytics(Firebase) 이용 통계 처리 내용을 안내합니다.">
 <meta name="twitter:image" content="https://jamkkan.yodams.com/assets/og-image.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,7 +35,6 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap">
 <link rel="stylesheet" href="styles.css">
-<script src="analytics-config.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -46,8 +54,8 @@
 </header>
 <main id="main">
   <div class="wrap page-head">
-    <div data-lang-block="ko" lang="ko"><h1>개인정보처리방침</h1><p class="meta">시행일: <time datetime="2026-12-19">2026년 12월 19일</time></p></div>
-    <div data-lang-block="en" lang="en" hidden><h1>Privacy Policy</h1><p class="meta">Effective date: <time datetime="2026-12-19">December 19, 2026</time></p></div>
+    <div data-lang-block="ko" lang="ko"><h1>개인정보처리방침</h1><p class="meta">시행일: <time datetime="2026-12-23">2026년 12월 23일</time></p></div>
+    <div data-lang-block="en" lang="en" hidden><h1>Privacy Policy</h1><p class="meta">Effective date: <time datetime="2026-12-23">December 23, 2026</time></p></div>
     <div class="lang-toggle" role="group" aria-label="언어 선택 / Language">
   <button type="button" data-lang="ko" aria-pressed="true" lang="ko">한국어</button>
   <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
@@ -94,13 +102,16 @@
 <li>앱 핵심 기능 제공 (습관적 앱 실행 전 5초 멈춤 제공, 보호 대상 앱·쉬어가기 기록·통계 관리 — 모든 앱 사용 기록은 이용자 기기 내부 SQLite에만 저장되며 외부 서버로 전송하지 않음)</li>
 <li>Pro 유료 구독 및 결제 상태 확인 (Google Play / Apple App Store 공식 인앱결제 연동)</li>
 <li>고객 문의 응대 및 지원 (<a href="mailto:info@yodams.com">info@yodams.com</a>으로 이용자가 직접 보낸 문의 처리)</li>
-<li>웹사이트(jamkkan.yodams.com) 방문 통계 분석 (GA4 측정 ID가 활성화된 경우에 한해 비식별 트래픽 분석)</li>
+<li>앱 이용 통계 분석 및 서비스 개선 (Google Analytics for Firebase / GA4)</li>
+<li>무료 버전 배너 광고 게재 (Google AdMob, Pro 이용 시 광고 없음)</li>
+<li>웹사이트(jamkkan.yodams.com) 방문 통계 분석 (Google Analytics 4)</li>
 </ul></section>
 <section id="ko-art2"><h2>제2조. 개인정보 처리 및 보유기간</h2>
 <ul>
 <li>앱 내 기록(보호 앱 목록, 5초 멈춤·선택 기록, 설정): 이용자 기기 내부에만 저장되며 앱 삭제 또는 앱 내 기록 초기화 시 즉시 파기(개발자 서버 보관 기간 없음)</li>
 <li>이메일 문의 내역(<a href="mailto:info@yodams.com">info@yodams.com</a>): 문의 처리 완료 후 1년 이내 파기(관계 법령에 보존 의무가 있는 경우 해당 기간 보관)</li>
-<li>웹사이트 접속·분석 기록(GA4 활성화 시): Google Analytics 기본 보관 정책(최대 14개월)에 따름</li>
+<li>앱 이용 통계(Google Analytics for Firebase / GA4) 및 웹사이트 접속·분석 기록(Google Analytics 4): Google Analytics 기본 보관 정책(최대 14개월)에 따름</li>
+<li>광고 관련 정보(Google AdMob): Google의 광고 데이터 보관 정책에 따름</li>
 <li>인앱결제 내역: Google Play 및 Apple App Store 각 스토어 정책 및 전자상거래 등에서의 소비자보호에 관한 법률에 따름</li>
 </ul></section>
 <section id="ko-art3"><h2>제3조. 개인정보 제3자 제공에 관한 사항</h2>
@@ -111,9 +122,10 @@
 <li>다. 제공하는 개인정보 항목: 해당 없음</li>
 <li>라. 제공받는 자의 개인정보 보유 및 이용 기간: 해당 없음</li>
 </ul>
-<p>※ 단, 유료 결제 시 결제는 Google Play 또는 Apple App Store를 통해 직접 처리됩니다.</p></section>
+<p>※ 단, 유료 결제 시 결제는 Google Play 또는 Apple App Store를 통해 직접 처리됩니다.</p>
+<p>※ 앱에 포함된 Google AdMob(광고) 및 Google Analytics for Firebase(앱 이용 통계), 웹사이트의 Google Analytics 4는 Google LLC가 각 서비스의 개인정보처리방침에 따라 정보를 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google 서비스 이용 파트너 사이트의 데이터 사용 안내</a>를 참고해 주세요.</p></section>
 <section id="ko-art4"><h2>제4조. 개인정보처리 위탁에 관한 사항</h2>
-<p>현재 개인정보 처리를 외부에 위탁하고 있지 않습니다.</p>
+<p>개발자는 현재 개인정보 처리를 외부 업체에 위탁하고 있지 않습니다. 다만 앱은 광고 게재를 위해 Google AdMob SDK를, 이용 통계 분석을 위해 Google Analytics for Firebase SDK를 사용하며, 웹사이트는 Google Analytics 4를 사용합니다.</p>
 <ul>
 <li>가. 위탁하는 업무 내용: 해당 없음</li>
 <li>나. 수탁업체명: 해당 없음</li>
@@ -121,11 +133,13 @@
 <p>위탁계약 시 개인정보보호 관련 법규의 준수, 개인정보에 관한 제3자 제공 금지 및 책임부담 등을 명확히 규정하고, 당해 계약내용을 서면 및 전자 보관하고 있습니다. 업체 변경 시 공지사항 및 개인정보처리방침을 통해 고지하겠습니다.</p></section>
 <section id="ko-art5"><h2>제5조. 정보주체 권리·의무 및 그 행사방법에 관한 사항</h2>
 <p>이용자는 개인정보주체로서 개인정보 열람 요구, 오류 정정 요구, 삭제 요구, 처리정지 요구 권리를 행사할 수 있습니다.</p>
-<p>앱 내부 기록은 앱 내 설정/초기화 또는 앱 삭제로 즉시 직접 삭제할 수 있으며, 문의 이메일 관련 요청은 <a href="mailto:info@yodams.com">info@yodams.com</a>으로 접수하면 지체 없이 조치합니다.</p></section>
+<p>앱 내부 기록은 앱 내 설정/초기화 또는 앱 삭제로 즉시 직접 삭제할 수 있으며, 문의 이메일 관련 요청은 <a href="mailto:info@yodams.com">info@yodams.com</a>으로 접수하면 지체 없이 조치합니다.</p>
+<p>광고 맞춤설정은 Android 설정의 Google 광고 설정 또는 iOS 설정의 추적 허용 설정에서 변경할 수 있고, Google Analytics 데이터 수집은 앱을 삭제하면 중단됩니다. 웹사이트 분석은 브라우저의 쿠키 차단 설정이나 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google 애널리틱스 차단 브라우저 부가기능</a>으로 제한할 수 있습니다.</p></section>
 <section id="ko-art6"><h2>제6조. 처리하는 개인정보 항목</h2>
 <ul>
 <li>가. 필수 항목: 앱 자체에서 외부 서버로 수집하는 필수 개인정보 없음(회원가입·로그인 없음). 단, Android에서 핵심 기능 동작을 위해 기기 내에서만 접근하는 권한(<code>PACKAGE_USAGE_STATS</code> 앱 사용 정보, <code>SYSTEM_ALERT_WINDOW</code> 다른 앱 위에 표시, 알림 및 포그라운드 서비스)은 기기 외부로 전송하지 않음.</li>
-<li>나. 선택 항목: 고객 지원 문의 시 이용자가 직접 발송한 이메일 주소 및 문의 내용, 웹사이트(jamkkan.yodams.com) 이용 시 GA4가 활성화된 경우에 한해 수집되는 쿠키·페이지 조회·기기/브라우저 비식별 통계 정보.</li>
+<li>나. 선택 항목: 고객 지원 문의 시 이용자가 직접 발송한 이메일 주소 및 문의 내용, 웹사이트(jamkkan.yodams.com) 이용 시 Google Analytics 4가 수집하는 쿠키·페이지 조회·기기/브라우저 통계 정보.</li>
+<li>다. 자동으로 처리되는 항목(앱): Google AdMob 광고 SDK가 처리하는 광고 ID(Android 광고 ID, iOS는 추적 허용 시의 광고 식별자), IP 주소, 기기·광고 상호작용 정보, 그리고 Google Analytics for Firebase가 처리하는 앱 인스턴스 ID, 기기·앱 정보, 화면 조회 및 기능 사용 이벤트(예: 온보딩 완료, 숨 고르기 시작·돌아가기·열기, Pro 안내 화면 조회, 구매 시작·완료, 영수증 저장). 앱 이름이나 멈춤 기록의 상세 내용은 이벤트에 포함하지 않습니다.</li>
 </ul>
 <h3>Android 권한과 사용 목적 (기기 내에서만 사용)</h3>
 <div class="table-scroll"><table>
@@ -167,8 +181,8 @@
 </ul></section>
 <section id="ko-art11"><h2>제11조. 개인정보처리방침 변경</h2>
 <ul>
-<li>‣ 이 개인정보처리방침은 2026년 12월 19일부터 적용됩니다.</li>
-<li>‣ 이전의 개인정보처리방침은 아래에서 확인할 수 있습니다. (최초 제정: 2026. 12. 19 시행 — 이전 개정 이력 없음)</li>
+<li>‣ 이 개인정보처리방침은 2026년 12월 23일부터 적용됩니다.</li>
+<li>‣ 이전의 개인정보처리방침은 아래에서 확인할 수 있습니다. (최초 제정: 2026. 12. 19 시행 / 2026. 12. 23 개정: Google AdMob 광고 및 Google Analytics for Firebase·GA4 이용 통계 관련 내용 추가)</li>
 </ul></section>
 </article></div>
       <div data-lang-block="en" hidden><article class="doc" lang="en">
@@ -182,13 +196,16 @@
 <li>Providing the app's core features (a 5-second pause before habitual app launches, and management of protected apps, pause records, and statistics — all app usage records are stored only in SQLite on the user's device and are not sent to any external server)</li>
 <li>Checking Pro paid subscriptions and payment status (through the official in-app purchases of Google Play / Apple App Store)</li>
 <li>Responding to and supporting customer inquiries (handling inquiries that users send directly to <a href="mailto:info@yodams.com">info@yodams.com</a>)</li>
-<li>Analyzing visit statistics for the website (jamkkan.yodams.com) (non-identifying traffic analysis only when a GA4 measurement ID is enabled)</li>
+<li>Analyzing app usage statistics and improving the service (Google Analytics for Firebase / GA4)</li>
+<li>Showing banner ads in the free version (Google AdMob; no ads with Pro)</li>
+<li>Analyzing visit statistics for the website (jamkkan.yodams.com) (Google Analytics 4)</li>
 </ul></section>
 <section id="en-art2"><h2>Article 2. Processing and Retention Period of Personal Information</h2>
 <ul>
 <li>In-app records (list of protected apps, 5-second pause and choice records, settings): stored only on the user's device and destroyed immediately when the app is uninstalled or records are reset within the app (no retention period on the developer's servers)</li>
 <li>Email inquiry records (<a href="mailto:info@yodams.com">info@yodams.com</a>): destroyed within 1 year after the inquiry has been resolved (retained for the period required if applicable laws require preservation)</li>
-<li>Website access and analytics records (when GA4 is enabled): subject to the default retention policy of Google Analytics (up to 14 months)</li>
+<li>App usage statistics (Google Analytics for Firebase / GA4) and website access and analytics records (Google Analytics 4): subject to the default retention policy of Google Analytics (up to 14 months)</li>
+<li>Advertising-related information (Google AdMob): subject to Google's advertising data retention policy</li>
 <li>In-app purchase records: subject to the policies of Google Play and Apple App Store and to the Act on Consumer Protection in Electronic Commerce</li>
 </ul></section>
 <section id="en-art3"><h2>Article 3. Provision of Personal Information to Third Parties</h2>
@@ -199,9 +216,10 @@
 <li>c. Personal information items provided: Not applicable</li>
 <li>d. Retention and use period of the recipient: Not applicable</li>
 </ul>
-<p>※ However, payments for paid purchases are processed directly through Google Play or Apple App Store.</p></section>
+<p>※ However, payments for paid purchases are processed directly through Google Play or Apple App Store.</p>
+<p>※ Google AdMob (ads) and Google Analytics for Firebase (app usage analytics) included in the app, and Google Analytics 4 on the website, may process information under the privacy policy of Google LLC. For details, see the <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p></section>
 <section id="en-art4"><h2>Article 4. Outsourcing of Personal Information Processing</h2>
-<p>We do not currently outsource the processing of personal information to any external party.</p>
+<p>The developer does not currently outsource the processing of personal information to any external company. However, the app uses the Google AdMob SDK to show ads and the Google Analytics for Firebase SDK to analyze usage statistics, and the website uses Google Analytics 4.</p>
 <ul>
 <li>a. Outsourced work: Not applicable</li>
 <li>b. Name of contractor: Not applicable</li>
@@ -209,11 +227,13 @@
 <p>When entering into an outsourcing agreement, we clearly stipulate compliance with personal information protection laws, prohibition of provision of personal information to third parties, and liability, and keep the contents of such agreements in writing and electronically. If the contractor changes, we will announce it through the notice page and this Privacy Policy.</p></section>
 <section id="en-art5"><h2>Article 5. Rights and Obligations of Data Subjects and How to Exercise Them</h2>
 <p>As a data subject, the user may exercise the rights to request access to, correction of errors in, deletion of, and suspension of processing of personal information.</p>
-<p>Records inside the app can be deleted directly and immediately through the app's settings/reset or by uninstalling the app. Requests related to inquiry emails can be sent to <a href="mailto:info@yodams.com">info@yodams.com</a>, and we will act on them without delay.</p></section>
+<p>Records inside the app can be deleted directly and immediately through the app's settings/reset or by uninstalling the app. Requests related to inquiry emails can be sent to <a href="mailto:info@yodams.com">info@yodams.com</a>, and we will act on them without delay.</p>
+<p>You can change ad personalization in the Google ads settings on Android or the tracking settings on iOS, and collection of Google Analytics data stops when you uninstall the app. Website analytics can be limited with your browser's cookie blocking settings or the <a href="https://tools.google.com/dlpage/gaoptout?hl=en" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p></section>
 <section id="en-art6"><h2>Article 6. Personal Information Items Processed</h2>
 <ul>
 <li>a. Required items: The app itself does not collect any required personal information to an external server (no sign-up or login). However, the permissions that Android accesses only within the device to operate core features (<code>PACKAGE_USAGE_STATS</code> app usage access, <code>SYSTEM_ALERT_WINDOW</code> display over other apps, notifications, and foreground service) do not transmit information outside the device.</li>
-<li>b. Optional items: The email address and inquiry content that the user sends directly when contacting customer support, and, only when GA4 is enabled while using the website (jamkkan.yodams.com), cookies, page views, and non-identifying device/browser statistics.</li>
+<li>b. Optional items: The email address and inquiry content that the user sends directly when contacting customer support, and cookies, page views, and device/browser statistics collected by Google Analytics 4 when using the website (jamkkan.yodams.com).</li>
+<li>c. Items processed automatically (app): the advertising ID (Android advertising ID, or the iOS advertising identifier if tracking is allowed), IP address, and device and ad interaction information processed by the Google AdMob ads SDK, and the app instance ID, device and app information, screen views, and feature usage events (such as onboarding completed, pause started, went back, opened, Pro screen viewed, purchase started or completed, and receipt saved) processed by Google Analytics for Firebase. Event data does not include app names or the details of your pause records.</li>
 </ul>
 <h3>Android permissions and why they are needed (used only on the device)</h3>
 <div class="table-scroll"><table>
@@ -255,8 +275,8 @@
 </ul></section>
 <section id="en-art11"><h2>Article 11. Changes to This Privacy Policy</h2>
 <ul>
-<li>‣ This Privacy Policy applies from December 19, 2026.</li>
-<li>‣ Previous versions of this Privacy Policy can be found below. (First enacted: effective December 19, 2026 — no previous revisions)</li>
+<li>‣ This Privacy Policy applies from December 23, 2026.</li>
+<li>‣ Previous versions of this Privacy Policy can be found below. (First enacted: effective December 19, 2026 / Revised December 23, 2026: added information about Google AdMob ads and Google Analytics for Firebase and GA4 usage analytics)</li>
 </ul></section>
 </article></div>
     </div>
